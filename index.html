@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="3;url=https://chat.whatsapp.com/E1rTtrfBpgYIpzhznFF0IK?mode=gi_t">
+<title>Redirecionando...</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;width:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;align-items:center;justify-content:center;background:#fff;padding:1rem}
+p{font-size:clamp(20px,5vw,30px);font-weight:500;color:#1a1a1a;text-align:center;line-height:1.6}
+#n{font-size:clamp(48px,12vw,80px);font-weight:700;display:inline-block;min-width:80px;text-align:center}
+</style>
+</head>
+<body>
+<p>Estou te direcionando para o grupo vip em <span id="n">3</span></p>
+<script type="text/javascript">
+(function() {
+  var LINK = "https://chat.whatsapp.com/E1rTtrfBpgYIpzhznFF0IK?mode=gi_t";
+  var count = 3;
+  var el = document.getElementById("n");
+  function tick() {
+    count = count - 1;
+    if (count <= 0) {
+      el.textContent = "0";
+      window.location.replace(LINK);
+    } else {
+      el.textContent = count;
+      setTimeout(tick, 1000);
+    }
+  }
+  setTimeout(tick, 1000);
+})();
+</script>
+</body>
+</html>
